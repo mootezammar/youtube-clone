@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+margin: 0;
+padding: 0%;
+box-sizing: border-box;
+font-family: sans-serif;
+}
+a{
+    text-decoration:none ;
+    color: #5a5a5a;
+}
+img{
+    cursor: pointer;
+}
+.side-link {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    width: fit-content;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
